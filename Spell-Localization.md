@@ -4,7 +4,7 @@ Never Island features a lightweight text parsing system which allows any spellâ€
 |Markup|Output|
 |-|-|
 |`Throw a fleck of flame, dealing {damage} damage.`|Throw a fleck of flame, dealing 5 damage.|
-|`<badTag>Take {selfDamage} damage.</badTag> Protect selected entity from {shield} damage.`|Take 1 damage. Protect selected entity from 4 damage.|
+|`<badTag>Take {selfDamage} damage.</badTag> Protect selected entity from {shield} damage.`|**Take 1 damage.** Protect selected entity from 4 damage.|
 |`You currently have {daggerCount} [daggerCount = 1? dagger\|daggers].`|You currently have 1 dagger.|
 |`Actualmente tienes {daggerCount} [daggerCount = 1? daga\|dagas].`|Actualmente tienes 2 dagas.|
 
