@@ -33,6 +33,11 @@ Variables are manually defined by each spell’s source code, e.g. the {level} v
 |walletCount = 3|`Steal {walletCount} enemies’ wallets.`|Steal 3 enemies’ wallets.|
 |explodeHats = 3, replaceHats = 2|`Explode {explodeHats} enemies’ hats, and replace {replaceHats} of them.`|Explode 3 enemies’ hats, and replace 2 of them.|
 
+# Tags
+To enhance the visuals of a spell, some may define certain spans of text which it wants to apply a special effect to, e.g. to make certain words wobble or shake.
+
+`<tagName>Whatever text you want</tagName>`
+
 # Conditionals
 Many languages have different word forms, depending on amount, possession, gender, etc. To accommodate this, it is possible to check variables and output different words depending on their value by using conditionals. These are contained within square brackets instead of curly ones, but their syntax is more complex:
 
@@ -87,9 +92,3 @@ Is NOT identical to
 `[daggerCount = 1?  dagger|daggers]`
 
 The space preceding “dagger” will be included in the output, e.g. “ dagger”.
-
-# Tags
-
-To enhance the visuals of a spell, some may define certain spans of text which it wants to apply a special effect to, e.g. to make certain words wobble or shake.
-
-`<tagName>Whatever text you want</tagName>`
