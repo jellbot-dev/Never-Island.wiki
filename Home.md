@@ -1,1 +1,1 @@
-Welcome to the Never-Island wiki!
+Welcome to the Never Island documentation!
