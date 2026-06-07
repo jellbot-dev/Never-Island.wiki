@@ -8,7 +8,7 @@ Never Island features a lightweight text parsing system which allows any spellâ€
 |`You currently have {daggerCount} [daggerCount = 1? dagger\|daggers].`|You currently have 1 dagger.|
 |`Actualmente tienes {daggerCount} [daggerCount = 1? daga\|dagas].`|Actualmente tienes 2 dagas.|
 
-# TL;DR:
+## TL;DR:
 Localization will be pretty simple, donâ€™t worry. An original English markup will be provided for each spell, so your job is just to replace all the non-variable words with whatever language you are translating to.
 # Syntax Overview
 |Symbol     |Meaning|
